@@ -1,6 +1,6 @@
 {
 	"name": "@hidayetcanozcan/nucleus-generic-api-caller",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "Type-safe generic API caller for Next.js Server Actions with automatic CRUD generation, React hooks, and CustomFetch integration.",
 	"main": "dist/index.js",
 	"types": "dist/index.d.ts",
